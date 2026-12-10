@@ -1,0 +1,22 @@
+[project]
+name = "tempo-de-rua"
+version = "0.1.0"
+description = "Travel times for every street in Rio, learned from bus GPS."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["tempo_de_rua*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
